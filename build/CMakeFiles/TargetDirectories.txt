@@ -1,0 +1,4 @@
+/media/harsh/DCE0CFDDE0CFBC50/DOCUMENTS/Harsh/CPP PROJECT/DATABASE_ENGINE_CPP/build/CMakeFiles/dbserver.dir
+/media/harsh/DCE0CFDDE0CFBC50/DOCUMENTS/Harsh/CPP PROJECT/DATABASE_ENGINE_CPP/build/CMakeFiles/test_db.dir
+/media/harsh/DCE0CFDDE0CFBC50/DOCUMENTS/Harsh/CPP PROJECT/DATABASE_ENGINE_CPP/build/CMakeFiles/edit_cache.dir
+/media/harsh/DCE0CFDDE0CFBC50/DOCUMENTS/Harsh/CPP PROJECT/DATABASE_ENGINE_CPP/build/CMakeFiles/rebuild_cache.dir

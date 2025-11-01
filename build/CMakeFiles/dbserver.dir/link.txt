@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/dbserver.dir/src/BTree.cpp.o CMakeFiles/dbserver.dir/src/Database.cpp.o CMakeFiles/dbserver.dir/src/Parser.cpp.o CMakeFiles/dbserver.dir/src/Server.cpp.o CMakeFiles/dbserver.dir/src/WAL.cpp.o -o dbserver 
